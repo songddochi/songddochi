@@ -17,9 +17,9 @@
 
 산업공학(Industrial & Management Engineering) 기반의 정량적 문제 해결력과 금융권 실무 경험을 바탕으로, **데이터 정합성(Data Integrity)과 재현 가능성(Reproducibility)을 최우선으로 하는 데이터 파이프라인**을 설계합니다.
 
-- **Point-in-Time Financial Pipelines**: 주식분할 보정(Adjusted Price/Volume), 재무제표 우선순위 선택, `+1Q` 시점 정렬을 통한 미래정보 누수(Data Leakage) 차단
 - **Relational Data Modeling & SQL**: 3차 정규화(3NF) 기반 RDB 스키마 설계, 데이터 사전(Data Dictionary) 수립, 외부 변수 결합 SQL 최적화
-- **End-to-End ML & Analytics**: 이종 데이터(시장·재무·기상·로그) 결합 피처 엔지니어링, 통계 검정, 실무 의사결정용 대시보드 구현
+- **End-to-End ML & Analytics**: 이종 데이터(기상·소방·로그·거시지표) 결합 피처 엔지니어링, 통계 검정, 실무 의사결정용 대시보드 구현
+- **Quantitative Optimization**: 시나리오 기반 공급망/수송비용 최적화 모델링 및 데이터 기반 운영 의사결정
 
 ---
 
@@ -27,10 +27,9 @@
 
 | Project | Domain & Focus | Key Engineering Highlights | Repository |
 | :--- | :--- | :--- | :--- |
-| **Stock Volatility & Risk-Rating Pipeline Spec** | Financial Data Engineering · Hana Financial TI | • 5개 도메인(기준정보·주가·신용·수급·재무) E2E 파이프라인 역분석 및 명세화<br>• 수정주가, `TERM_TYPE` 재무 선택, **`+1Q` Point-in-Time Join**, QoQ/YoY 예외처리<br>• Next-Quarter **MDD Target** 및 데이터/피처/모델 3단계 재현 검증 체계 수립 | [financial-risk-pipeline-spec](https://github.com/songddochi/financial-risk-pipeline-spec) |
-| **119 Emergency Call Forecasting Pipeline** | Spatiotemporal ML · **기상청 공모전 본선 5위** | • 기상·소방·지형·외부 이종 데이터 융합 일별 신고 건수 예측<br>• Count Data 특성을 반영한 **Poisson-Loss CatBoost** (`RMSE 0.8` / `MAE 0.43`)<br>• **SHAP** 변수 기여도 해석 및 실시간 **Streamlit** 관제 대시보드 구축 | [kma-119-forecast-pipeline](https://github.com/songddochi/kma-119-forecast-pipeline) |
-| **Restaurant Ops 3NF RDB & Demand System** | Data Modeling · SQL Engineering | • 수기 장부/POS 한계를 해결하는 **3차 정규화(3NF) 8개 테이블** RDB 설계<br>• 날씨·지역 행사·리뷰 데이터를 결합한 SQL 매개변수 쿼리 구현<br>• 발주 오차 **20%+ 개선** 및 식자재 폐기율 **약 15~20% 감소** | [restaurant-rdb-ops-system](https://github.com/songddochi/restaurant-rdb-ops-system) |
-| **PUBG Player Behavior Pipeline (G-BTI)** | Large-Scale Log Analytics · ToBig's | • **170,000+ 매치** · 50개 행동 변수 API 수집 파이프라인 구축<br>• **DBSCAN** 비선형 군집화 → **RBF-SVM** 동적 임계값 분류 및 **Mann-Whitney U** 검정<br>• 32개 유저 행동 페르소나(G-BTI) 및 이동 경로 시각화 프로토타입 | [pubg-behavior-analytics-gbti](https://github.com/songddochi/pubg-behavior-analytics-gbti) |
+| **Spatiotemporal Emergency Demand Forecasting** | Spatiotemporal ML · **기상청 공모전 본선 5위** | • 기상·소방·지형·외부 이종 데이터 융합 일별 신고 건수 예측<br>• Count Data 특성을 반영한 **Poisson-Loss CatBoost** (`RMSE 0.8` / `MAE 0.43`)<br>• **SHAP** 변수 기여도 해석 및 실시간 **Streamlit** 관제 대시보드 구축 | [kma-119-forecast-pipeline](https://github.com/songddochi/kma-119-forecast-pipeline) |
+| **Commercial F&B 3NF RDB & Demand Analytics** | Data Modeling · SQL Engineering | • 수기 장부/POS 한계를 해결하는 **3차 정규화(3NF) 8개 테이블** RDB 설계<br>• 날씨·지역 행사·리뷰 데이터를 결합한 SQL 매개변수 쿼리 구현<br>• 발주 오차 **20%+ 개선** 및 식자재 폐기율 **약 15~20% 감소** | [restaurant-rdb-ops-system](https://github.com/songddochi/restaurant-rdb-ops-system) |
+| **Large-Scale Telemetry & Behavioral Segmentation** | Log Ingestion & ML · ToBig's Conference | • **170,000+ 매치** · 50개 행동 변수 API 수집 파이프라인 구축<br>• **DBSCAN** 비선형 군집화 → **RBF-SVM** 동적 임계값 분류 및 **Mann-Whitney U** 검정<br>• 32개 행동 세그먼트(G-BTI) 분류 및 이동 경로 시각화 프로토타입 | [pubg-behavior-analytics-gbti](https://github.com/songddochi/pubg-behavior-analytics-gbti) |
 
 ---
 
@@ -38,8 +37,6 @@
 
 ### Work Experience
 - **하나금융TI (Hana Financial TI)** — *Big Data & AI Lab Intern* `(2026.07 – Present)`
-  - 주식 위험등급평가 ML 데이터 파이프라인 Legacy Code 역분석 및 E2E 데이터 명세화
-  - Point-in-Time 시점 정렬 검증, Sentinel/예외값 규칙 식별, 재현성 검증 기준 정립
 - **인크루트 (Incruit)** — *Data Team 1 Intern* `(2024.12 – 2025.02)`
   - AI 학습 데이터 구축·가공 파이프라인 운영 및 데이터 검수 체크리스트 표준화로 재작업률 감소
 
