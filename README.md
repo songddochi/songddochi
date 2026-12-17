@@ -39,10 +39,14 @@
 ## Experience & Leadership
 
 ### Work Experience
-- **하나금융융합기술원 (Hana Institute of Technology)** — *Big Data & AI Lab Intern* `(2026.07 – Present)`
-- **PwC (삼일PwC)** — *Research Assistant (RA)*
+- **PwC 컨설팅 (PwC Korea)** — *Financial AX Project Research Assistant (RA)* `(2026.10 – Present)`
+  - 금융 고객사 현업 이해관계자 인터뷰를 통한 부서별 업무·데이터 병목 진단 및 전사 AX 워크플로우 도입 실행 방안 도출
+  - 국내외 AI 활용 사례 및 규제·법규, Responsible AI 가이드라인 리서치 기반 AI·데이터 거버넌스 활용 기준 수립
+- **하나금융융합기술원 (Hana Institute of Technology)** — *Big Data & AI Lab Intern* `(2026.07 – 2026.10)`
+  - 금융 ML 데이터 파이프라인의 원천 수집·파생변수·타겟 산출 로직 역분석 및 시계열 데이터 누수 방지(Point-in-Time) 규칙 표준 명세화
+  - 국내 주요 금융사 벤치마킹 기반 코어 분석 모델의 현업 계열사 확산(Hub & Spoke) 거버넌스 운영 모델 수립
 - **인크루트 (Incruit)** — *Data Team 1 Intern* `(2024.12 – 2025.02)`
-  - AI 학습 데이터 구축·가공 파이프라인 운영 및 데이터 검수 체크리스트 표준화로 재작업률 감소
+  - AI 학습 데이터 구축·가공 파이프라인 운영 및 데이터 품질 진단·검수 체크리스트 표준화로 재작업률 **30% 절감**
 
 ### Activities & Awards
 - **기상청 날씨 빅데이터 콘테스트 본선 5위 (입상)** `(2025.08)` — 소방·기상 융합 119 신고 예측 및 대시보드
