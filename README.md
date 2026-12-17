@@ -7,6 +7,7 @@
 *Building reproducible data architectures, Point-in-Time financial pipelines, and decision-ready analytics.*
 
 [![Email](https://img.shields.io/badge/Email-shyun3111%40gmail.com-0064FF?style=flat-square&logo=gmail&logoColor=white)](mailto:shyun3111@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-suhyunsong2111-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/suhyunsong2111)
 [![GitHub](https://img.shields.io/badge/GitHub-songddochi-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/songddochi)
 
 </div>
@@ -30,6 +31,8 @@
 | **Spatiotemporal Emergency Demand Forecasting** | Spatiotemporal ML · **기상청 공모전 본선 5위** | • 기상·소방·지형·외부 이종 데이터 융합 일별 신고 건수 예측<br>• Count Data 특성을 반영한 **Poisson-Loss CatBoost** (`RMSE 0.8` / `MAE 0.43`)<br>• **SHAP** 변수 기여도 해석 및 실시간 **Streamlit** 관제 대시보드 구축 | [kma-119-forecast-pipeline](https://github.com/songddochi/kma-119-forecast-pipeline) |
 | **Commercial F&B 3NF RDB & Demand Analytics** | Data Modeling · SQL Engineering | • 수기 장부/POS 한계를 해결하는 **3차 정규화(3NF) 8개 테이블** RDB 설계<br>• 날씨·지역 행사·리뷰 데이터를 결합한 SQL 매개변수 쿼리 구현<br>• 발주 오차 **20%+ 개선** 및 식자재 폐기율 **약 15~20% 감소** | [restaurant-rdb-ops-system](https://github.com/songddochi/restaurant-rdb-ops-system) |
 | **Large-Scale Telemetry & Behavioral Segmentation** | Log Ingestion & ML · ToBig's Conference | • **170,000+ 매치** · 50개 행동 변수 API 수집 파이프라인 구축<br>• **DBSCAN** 비선형 군집화 → **RBF-SVM** 동적 임계값 분류 및 **Mann-Whitney U** 검정<br>• 32개 행동 세그먼트(G-BTI) 분류 및 이동 경로 시각화 프로토타입 | [pubg-behavior-analytics-gbti](https://github.com/songddochi/pubg-behavior-analytics-gbti) |
+| **EXAONE 4.0 W4A16 GPTQ Quantization** | LLM Compression · **LG Aimers 8th** | • `LGAI-EXAONE/EXAONE-4.0-1.2B` 대상 `W4A16` GPTQ 양자화 파이프라인 구현<br>• `MANTA-1M` 캘리브레이션 및 파라미터 튜닝으로 **0.5868점(목표 0.51 상회)** 달성<br>• 양자화 원리(GPTQ/AWQ) 도식화 및 팀 내 기술 세미나 주도 | [exaone-w4a16-quantization](https://github.com/songddochi/exaone-w4a16-quantization) |
+| **Macro-Scenario Supply Chain Optimization** | Operations Research · **KAIST/KIIE 장려상** | • 미 대선 시나리오(공화당/민주당)별 자동차 원자재 수요·공급망 파급력 분석<br>• 시나리오별 수송비용표 및 목적함수($Z$) 최적화 모델링 (**오차율 5% 내**)<br>• 내연기관차·전기차 최적 수송 배분안 및 순이익 비교 시뮬레이션 | [macro-supply-chain-optimization](https://github.com/songddochi/macro-supply-chain-optimization) |
 
 ---
 
