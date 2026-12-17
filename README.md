@@ -39,6 +39,8 @@
 ## Experience & Leadership
 
 ### Work Experience
+- **하나금융융합기술원 (Hana Institute of Technology)** — *Big Data & AI Lab Intern* `(2026.07 – Present)`
+- **PwC (삼일PwC)** — *Research Assistant (RA)*
 - **인크루트 (Incruit)** — *Data Team 1 Intern* `(2024.12 – 2025.02)`
   - AI 학습 데이터 구축·가공 파이프라인 운영 및 데이터 검수 체크리스트 표준화로 재작업률 감소
 
