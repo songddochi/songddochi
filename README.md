@@ -65,6 +65,5 @@
 
 ---
 
-## Education & Certifications
+## Education
 - **경기대학교 (Kyonggi University)** — 산업경영공학과 (Industrial & Management Engineering)
-- **Google Analytics 4 (GA4)** Certified · **OPIc** Intermediate Low
